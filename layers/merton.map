@@ -95,7 +95,7 @@ MAP
     METADATA
       "wfs_title"          "Merton Tree Points"
       "wfs_srs"            "EPSG:3857 EPSG:27700"
-      "gml_include_items"  "TREECODE"
+      "gml_include_items"  "TREECODE,SITENAME"
       "gml_featureid"      "TREECODE"
       "wfs_enable_request" "*"
     END
@@ -112,7 +112,7 @@ MAP
     METADATA
       "wfs_title"          "Merton Tree Groups"
       "wfs_srs"            "EPSG:3857 EPSG:27700"
-      "gml_include_items"  "TREECODE"
+      "gml_include_items"  "TREECODE,SITENAME"
       "gml_featureid"      "TREECODE"
       "wfs_enable_request" "*"
     END
