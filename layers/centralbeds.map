@@ -25,7 +25,7 @@ MAP
     NAME "Highways"
     METADATA
       "wfs_title"           "Highways" ##REQUIRED
-      "gml_include_items"   "unit_id,asset_ref"
+      "gml_include_items"   "all"
       "gml_asset_ref_alias" "usrn"
       "gml_featureid"       "unit_id" ## REQUIRED
       "wfs_enable_request"  "*"
