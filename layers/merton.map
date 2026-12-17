@@ -102,6 +102,7 @@ MAP
     TYPE POINT
     STATUS ON
     DATA 'merton/All_Trees'
+    FILTER ( "[OWNER]" ne 'Transport for London' )
     PROJECTION
       "init=epsg:27700"
     END
@@ -119,6 +120,7 @@ MAP
     TYPE POLYGON
     STATUS ON
     DATA 'merton/Ezytreev_Groups'
+    FILTER ( "[OWNER]" ne 'Transport for London' )
     PROJECTION
       "init=epsg:27700"
     END
